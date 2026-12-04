@@ -9,7 +9,7 @@
 </div>
 
 
-<p align="center"><img src="assets/gameplay.gif" alt="Dino Runner Gameplay" width="75%" /></p>
+<p align="center"><img src="CG/assets/gameplay.gif" alt="Dino Runner Gameplay" width="50%" /></p>
 
 ---
 
